@@ -1,0 +1,1 @@
+{"description":"Conservative momentum-gated crypto paper-trading bot for predicted.gg (predicted-crypto-race-01).","name":"calm-current-crypto","private":true,"scripts":{"bind":"node bind.mjs","enter":"node bot.mjs enter","guard":"node bot.mjs guard","status":"node bot.mjs status"},"type":"module","version":"1.0.0"}
